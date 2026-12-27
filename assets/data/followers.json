@@ -1,0 +1,59 @@
+{
+  "Fighter": {
+    "leader": [
+      { "roll": "01-40", "description": "guerreiro de 5º nível, armadura simples, escudo, machado de batalha +2" },
+      { "roll": "41-75", "description": "guerreiro de 6º nível, armadura simples, escudo +1, lança+1, adaga +1" },
+      { "roll": "76-95", "description": "guerreiro de 6º nível, armadura simples +1, escudo +1, lança +1, adaga +1, além de um guerreiro de 3º nível, cota de talas, escudo, besta da distância" },
+      { "roll": "96-99", "description": "guerreiro de 7º nível, armadura simples +1, escudo +1, espada larga +1, cavalo de batalha pesado com ferraduras da velocidade" },
+      { "roll": "00", "description": "escolha do Mestre" }
+    ],
+    "troops": [
+      { "roll": "01-50", "description": "vinte soldados de cavalaria com loriga, escudo, três azagaias, espada longa, machadinha; cem soldados de infantaria com brunea, arma de haste, clava" },
+      { "roll": "51-75", "description": "vinte soldados de cavalaria com cota de talas, maçaestrela, machadinha; sessenta soldados de infantaria com corselete de couro, pique, espada curta" },
+      { "roll": "76-90", "description": "quarenta soldados de infantaria com cota de malha, besta pesada, espada curta; vinte soldados de infantaria com cota de malha, besta leve, bidente" },
+      { "roll": "91-99", "description": "dez soldados de cavalaria com lorigas e segmentada, escudo,lança, espada bastarda, maça; vinte soldados de cavalaria com brunea, escudo, lança, espada larga, maça; trinta soldados de cavalaria com corselete de couro batido, escudo, lança, espada longa" },
+      { "roll": "00", "description": "escolha do Mestre (bárbaros, caçadores de cabeça, homens comuns armados, cavalaria extrapesada, etc.) o jogador escolhe o tipo" }
+    ],
+    "elite_unit": [
+      { "roll": "01-10", "description": "dez cavaleiros montados: guerreiros de 1º nível, com armadura de batalha, escudo grande, lança, espada larga, maçarela e cavalo pesado de batalha totalmente equipado" },
+      { "roll": "11-20", "description": "dez elfos guerreiro/mago de 1º nível com cota de malha, espada longa, arco longo, adaga" },
+      { "roll": "21-30", "description": "quinze guardiões: rangers de 1º nível, com brunea, escudo, espada longa, lança, arco longo" },
+      { "roll": "31-40", "description": "vinte furiosos: guerreiros de 2º nível, com corselete de couro, escudo, machado de batalha, espada larga, adaga (furiosos recebem +1 de bônus nas jogadas de ataque e dano)" },
+      { "roll": "41-65", "description": "vinte arqueiros especialistas: guerreiros de 1º nível, com corselete de couro batido, arcos longos ou bestas (+2 nas jogadas de ataque, ou especialização em arco, se a regra opcional for usada)" },
+      { "roll": "66-99", "description": "trinta soldados de infantaria: guerreiros de 1º nível, com armadura simples, escudo de corpo, lança, espada curta" },
+      { "roll": "00", "description": "escolha do Mestre (cavaleiros de pégasos, de águias, semi-humanos, tropa de sítio, etc.)." }
+    ]
+  },
+  "Ranger": {
+    "followers": [
+      { "roll": "01-10", "description": "Urso negro", "unique": false },
+      { "roll": "11-20", "description": "Urso marrom", "unique": false },
+      { "roll": "21", "description": "Brownie", "unique": true },
+      { "roll": "22-26", "description": "Clérigo (humano)", "unique": false },
+      { "roll": "27-38", "description": "Cão/Lobo", "unique": false },
+      { "roll": "39-40", "description": "Druida", "unique": false },
+      { "roll": "41-50", "description": "Falcão", "unique": false },
+      { "roll": "51-53", "description": "Guerreiro (elfo)", "unique": false },
+      { "roll": "54-55", "description": "Guerreiro (gnomo)", "unique": false },
+      { "roll": "56-57", "description": "Guerreiro (halfling)", "unique": false },
+      { "roll": "58-65", "description": "Guerreiro (humano)", "unique": false },
+      { "roll": "66", "description": "Guerreiro/Mago (elfo)", "unique": true },
+      { "roll": "67-72", "description": "Grande felino (leão, tigre, etc.)", "unique": true },
+      { "roll": "73", "description": "Hipogrifo", "unique": true },
+      { "roll": "74", "description": "Pégaso", "unique": true },
+      { "roll": "75", "description": "Pixie", "unique": true },
+      { "roll": "76-80", "description": "Ranger (meio-elfo)", "unique": false },
+      { "roll": "81-90", "description": "Ranger (humano)", "unique": false },
+      { "roll": "91-94", "description": "Corvo", "unique": false },
+      { "roll": "95", "description": "Sátiro", "unique": true },
+      { "roll": "96", "description": "Ladrão (halfling)", "unique": false },
+      { "roll": "97", "description": "Ladrão (humano)", "unique": false },
+      { "roll": "98", "description": "Ente", "unique": true },
+      { "roll": "99", "description": "Homem-Urso/Homem-Tigre", "unique": true },
+      { "roll": "100", "description": "Outra criatura selvagem (escolhida pelo Mestre)", "unique": false }
+    ],
+    "notes": [
+      "Se o ranger já tem um seguidor marcado como único (unique: true), descarte este resultado e jogue novamente."
+    ]
+  }
+}

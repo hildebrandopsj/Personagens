@@ -1,0 +1,22 @@
+[
+  { "name": "Armadura completa", "kind": "armor", "cost": "4.000–10.000 po", "weight_kg": 35.0, "base_ac": 1 },
+  { "name": "Armadura de batalha", "kind": "armor", "cost": "2000 po", "weight_kg": 30.0, "base_ac": 2 },
+  { "name": "Armadura de bronze", "kind": "armor", "cost": "400 po", "weight_kg": 22.5, "base_ac": 4 },
+  { "name": "Armadura simples", "kind": "armor", "cost": "600 po", "weight_kg": 25.0, "base_ac": 3 },
+  { "name": "Brigantina", "kind": "armor", "cost": "120 po", "weight_kg": 17.5, "base_ac": 6 },
+  { "name": "Brunea", "kind": "armor", "cost": "120 po", "weight_kg": 20.0, "base_ac": 6 },
+  { "name": "Corselete acolchoado", "kind": "armor", "cost": "4 po", "weight_kg": 5.0, "base_ac": 8 },
+  { "name": "Corselete de couro", "kind": "armor", "cost": "5 po", "weight_kg": 7.5, "base_ac": 8 },
+  { "name": "Corselete de couro batido", "kind": "armor", "cost": "20 po", "weight_kg": 12.5, "base_ac": 7 },
+  { "name": "Cota de malha", "kind": "armor", "cost": "75 po", "weight_kg": 20.0, "base_ac": 5 },
+  { "name": "Cota de talas", "kind": "armor", "cost": "80 po", "weight_kg": 20.0, "base_ac": 4 },
+  { "name": "Gibão de peles", "kind": "armor", "cost": "15 po", "weight_kg": 15.0, "base_ac": 6 },
+  { "name": "Loriga", "kind": "armor", "cost": "100 po", "weight_kg": 15.0, "base_ac": 7 },
+  { "name": "Loriga segmentada", "kind": "armor", "cost": "200 po", "weight_kg": 17.5, "base_ac": 4 },
+  { "name": "Elmo - Basinet", "kind": "helmet", "category": "Elmo", "cost": "8 po", "weight_kg": 2.5 },
+  { "name": "Elmo - Elmo grande", "kind": "helmet", "category": "Elmo", "cost": "30 po", "weight_kg": 5.0 },
+  { "name": "Escudo - Broquel", "kind": "shield", "category": "Escudo", "cost": "1 po", "weight_kg": 1.5, "ac_modifier": -1 },
+  { "name": "Escudo - Escudo de corpo", "kind": "shield", "category": "Escudo", "cost": "10 po", "weight_kg": 7.5, "ac_modifier": -1 },
+  { "name": "Escudo - Escudo médio", "kind": "shield", "category": "Escudo", "cost": "7 po", "weight_kg": 5.0, "ac_modifier": -1 },
+  { "name": "Escudo - Escudo pequeno", "kind": "shield", "category": "Escudo", "cost": "3 po", "weight_kg": 2.5, "ac_modifier": -1 }
+]

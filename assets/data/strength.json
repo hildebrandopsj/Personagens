@@ -1,0 +1,302 @@
+[
+  {
+    "score": "1",
+    "hit_prob": -5,
+    "damage_adj": -4,
+    "weight_allowance": 0.5,
+    "max_press": 1.5,
+    "open_doors": "1",
+    "bend_bars": 0,
+    "notes": ""
+  },
+  {
+    "score": "2",
+    "hit_prob": -3,
+    "damage_adj": -2,
+    "weight_allowance": 0.5,
+    "max_press": 2.5,
+    "open_doors": "1",
+    "bend_bars": 0,
+    "notes": ""
+  },
+  {
+    "score": "3",
+    "hit_prob": -3,
+    "damage_adj": -1,
+    "weight_allowance": 2.5,
+    "max_press": 5,
+    "open_doors": "2",
+    "bend_bars": 0,
+    "notes": ""
+  },
+  {
+    "score": "4",
+    "hit_prob": -2,
+    "damage_adj": -1,
+    "weight_allowance": 4.5,
+    "max_press": 12,
+    "open_doors": "3",
+    "bend_bars": 0,
+    "notes": ""
+  },
+  {
+    "score": "5",
+    "hit_prob": -2,
+    "damage_adj": -1,
+    "weight_allowance": 4.5,
+    "max_press": 12,
+    "open_doors": "3",
+    "bend_bars": 0,
+    "notes": ""
+  },
+  {
+    "score": "6",
+    "hit_prob": -1,
+    "damage_adj": 0,
+    "weight_allowance": 9,
+    "max_press": 25,
+    "open_doors": "4",
+    "bend_bars": 0,
+    "notes": ""
+  },
+  {
+    "score": "7",
+    "hit_prob": -1,
+    "damage_adj": 0,
+    "weight_allowance": 9,
+    "max_press": 25,
+    "open_doors": "4",
+    "bend_bars": 0,
+    "notes": ""
+  },
+  {
+    "score": "8",
+    "hit_prob": 0,
+    "damage_adj": 0,
+    "weight_allowance": 16,
+    "max_press": 40,
+    "open_doors": "5",
+    "bend_bars": 1,
+    "notes": ""
+  },
+  {
+    "score": "9",
+    "hit_prob": 0,
+    "damage_adj": 0,
+    "weight_allowance": 16,
+    "max_press": 40,
+    "open_doors": "5",
+    "bend_bars": 1,
+    "notes": ""
+  },
+  {
+    "score": "10",
+    "hit_prob": 0,
+    "damage_adj": 0,
+    "weight_allowance": 18,
+    "max_press": 50,
+    "open_doors": "6",
+    "bend_bars": 2,
+    "notes": ""
+  },
+  {
+    "score": "11",
+    "hit_prob": 0,
+    "damage_adj": 0,
+    "weight_allowance": 18,
+    "max_press": 50,
+    "open_doors": "6",
+    "bend_bars": 2,
+    "notes": ""
+  },
+  {
+    "score": "12",
+    "hit_prob": 0,
+    "damage_adj": 0,
+    "weight_allowance": 20,
+    "max_press": 65,
+    "open_doors": "7",
+    "bend_bars": 4,
+    "notes": ""
+  },
+  {
+    "score": "13",
+    "hit_prob": 0,
+    "damage_adj": 0,
+    "weight_allowance": 20,
+    "max_press": 65,
+    "open_doors": "7",
+    "bend_bars": 4,
+    "notes": ""
+  },
+  {
+    "score": "14",
+    "hit_prob": 0,
+    "damage_adj": 0,
+    "weight_allowance": 25,
+    "max_press": 80,
+    "open_doors": "8",
+    "bend_bars": 7,
+    "notes": ""
+  },
+  {
+    "score": "15",
+    "hit_prob": 0,
+    "damage_adj": 0,
+    "weight_allowance": 25,
+    "max_press": 80,
+    "open_doors": "8",
+    "bend_bars": 7,
+    "notes": ""
+  },
+  {
+    "score": "16",
+    "hit_prob": 0,
+    "damage_adj": 1,
+    "weight_allowance": 30,
+    "max_press": 90,
+    "open_doors": "9",
+    "bend_bars": 10,
+    "notes": ""
+  },
+  {
+    "score": "17",
+    "hit_prob": 1,
+    "damage_adj": 1,
+    "weight_allowance": 40,
+    "max_press": 100,
+    "open_doors": "10",
+    "bend_bars": 13,
+    "notes": ""
+  },
+  {
+    "score": "18",
+    "hit_prob": 1,
+    "damage_adj": 2,
+    "weight_allowance": 50,
+    "max_press": 115,
+    "open_doors": "11",
+    "bend_bars": 16,
+    "notes": ""
+  },
+  {
+    "score": "18/01-50",
+    "hit_prob": 1,
+    "damage_adj": 3,
+    "weight_allowance": 60,
+    "max_press": 125,
+    "open_doors": "12",
+    "bend_bars": 20,
+    "notes": ""
+  },
+  {
+    "score": "18/51-75",
+    "hit_prob": 2,
+    "damage_adj": 3,
+    "weight_allowance": 75,
+    "max_press": 140,
+    "open_doors": "13",
+    "bend_bars": 25,
+    "notes": ""
+  },
+  {
+    "score": "18/76-90",
+    "hit_prob": 2,
+    "damage_adj": 4,
+    "weight_allowance": 85,
+    "max_press": 150,
+    "open_doors": "14",
+    "bend_bars": 30,
+    "notes": ""
+  },
+  {
+    "score": "18/91-99",
+    "hit_prob": 2,
+    "damage_adj": 5,
+    "weight_allowance": 105,
+    "max_press": 175,
+    "open_doors": "15(3)",
+    "bend_bars": 35,
+    "notes": ""
+  },
+  {
+    "score": "18/00",
+    "hit_prob": 3,
+    "damage_adj": 6,
+    "weight_allowance": 150,
+    "max_press": 220,
+    "open_doors": "16(6)",
+    "bend_bars": 40,
+    "notes": ""
+  },
+  {
+    "score": "19",
+    "hit_prob": 3,
+    "damage_adj": 7,
+    "weight_allowance": 220,
+    "max_press": 290,
+    "open_doors": "16(8)",
+    "bend_bars": 50,
+    "notes": "Gigante da Colina"
+  },
+  {
+    "score": "20",
+    "hit_prob": 3,
+    "damage_adj": 8,
+    "weight_allowance": 245,
+    "max_press": 315,
+    "open_doors": "17(10)",
+    "bend_bars": 60,
+    "notes": "Gigante das Rochas"
+  },
+  {
+    "score": "21",
+    "hit_prob": 4,
+    "damage_adj": 9,
+    "weight_allowance": 290,
+    "max_press": 365,
+    "open_doors": "17(12)",
+    "bend_bars": 70,
+    "notes": "Gigante do Gelo"
+  },
+  {
+    "score": "22",
+    "hit_prob": 4,
+    "damage_adj": 10,
+    "weight_allowance": 355,
+    "max_press": 440,
+    "open_doors": "18(14)",
+    "bend_bars": 80,
+    "notes": "Gigante do Fogo"
+  },
+  {
+    "score": "23",
+    "hit_prob": 5,
+    "damage_adj": 11,
+    "weight_allowance": 425,
+    "max_press": 515,
+    "open_doors": "18(16)",
+    "bend_bars": 90,
+    "notes": "Gigante das Nuvens"
+  },
+  {
+    "score": "24",
+    "hit_prob": 6,
+    "damage_adj": 12,
+    "weight_allowance": 560,
+    "max_press": 655,
+    "open_doors": "19(17)",
+    "bend_bars": 95,
+    "notes": "Gigante das Tempestades"
+  },
+  {
+    "score": "25",
+    "hit_prob": 7,
+    "damage_adj": 14,
+    "weight_allowance": 695,
+    "max_press": 795,
+    "open_doors": "19(18)",
+    "bend_bars": 99,
+    "notes": "Titã"
+  }
+]

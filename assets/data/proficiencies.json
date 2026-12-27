@@ -1,0 +1,155 @@
+{
+  "notes": {
+    "NN": "Não Necessário",
+    "*_general": "Podem ser compradas com pontos de perícias em armas.",
+    "*_combat": "Podem ser compradas com pontos de perícias em armas e estão disponíveis apenas se as regras de Combate Avançado forem adotadas.",
+    "**_combat": "Podem ser compradas com pontos de perícias em armas se Combate Avançado for adotado; além disso, o personagem deve ser perito em artes marciais.",
+    "***": "Pertence ao Player's Option: Skills & Powers e está disponível apenas se o mestre permitir."
+  },
+  "class_groups": {
+    "Fighter": ["Warrior", "General"],
+    "Paladin": ["Warrior", "General", "Priest"],
+    "Ranger": ["Warrior", "Wizard", "General"],
+    "Cleric": ["Priest", "General"],
+    "Druid": ["Priest", "Warrior", "General"],
+    "Mage": ["Wizard", "General"],
+    "Specialist": ["Wizard", "General"],
+    "Thief": ["Rogue", "General"],
+    "Bard": ["Rogue", "Warrior", "Wizard", "General"],
+    "Psionicist": ["Psionicist", "General"]
+  },
+  "slot_progression": {
+    "Warrior": {
+      "weapon_initial": 4,
+      "weapon_every_levels": 3,
+      "non_proficiency_penalty": -2,
+      "non_weapon_initial": 3,
+      "non_weapon_every_levels": 3
+    },
+    "Wizard": {
+      "weapon_initial": 1,
+      "weapon_every_levels": 6,
+      "non_proficiency_penalty": -5,
+      "non_weapon_initial": 4,
+      "non_weapon_every_levels": 3
+    },
+    "Priest": {
+      "weapon_initial": 2,
+      "weapon_every_levels": 4,
+      "non_proficiency_penalty": -3,
+      "non_weapon_initial": 4,
+      "non_weapon_every_levels": 3
+    },
+    "Rogue": {
+      "weapon_initial": 2,
+      "weapon_every_levels": 4,
+      "non_proficiency_penalty": -3,
+      "non_weapon_initial": 3,
+      "non_weapon_every_levels": 4
+    },
+    "Psionicist": {
+      "weapon_initial": 2,
+      "weapon_every_levels": 5,
+      "non_proficiency_penalty": -4,
+      "non_weapon_initial": 3,
+      "non_weapon_every_levels": 3
+    }
+  },
+  "groups": {
+    "General": [
+      { "name": "Agricultura", "slots": 1, "abilities": ["intelligence"], "modifier": 0 },
+      { "name": "Artesanato em Couro", "slots": 1, "abilities": ["intelligence"], "modifier": 0 },
+      { "name": "Cantar", "slots": 1, "abilities": ["charisma"], "modifier": 0 },
+      { "name": "Carpintaria", "slots": 1, "abilities": ["strength"], "modifier": 0 },
+      { "name": "Cavalgar Criatura Alada", "slots": 2, "abilities": ["wisdom"], "modifier": -2 },
+      { "name": "Cavalgar Criatura Terrestre", "slots": 1, "abilities": ["wisdom"], "modifier": 3 },
+      { "name": "Cerâmica", "slots": 1, "abilities": ["dexterity"], "modifier": -2 },
+      { "name": "Costura/Alfaiataria", "slots": 1, "abilities": ["dexterity"], "modifier": -1 },
+      { "name": "Cozinhar", "slots": 1, "abilities": ["intelligence"], "modifier": 0 },
+      { "name": "Dança", "slots": 1, "abilities": ["dexterity"], "modifier": 0 },
+      { "name": "Etiqueta", "slots": 1, "abilities": ["charisma"], "modifier": 0 },
+      { "name": "Forjaria", "slots": 1, "abilities": ["strength"], "modifier": 0 },
+      { "name": "Heráldica", "slots": 1, "abilities": ["intelligence"], "modifier": 0 },
+      { "name": "Idiomas Modernos", "slots": 1, "abilities": ["intelligence"], "modifier": 0 },
+      { "name": "Lidar com Animais", "slots": 1, "abilities": ["wisdom"], "modifier": -1 },
+      { "name": "Marinhagem", "slots": 1, "abilities": ["dexterity"], "modifier": 1 },
+      { "name": "Mineração", "slots": 2, "abilities": ["wisdom"], "modifier": -3 },
+      { "name": "Natação", "slots": 1, "abilities": ["strength"], "modifier": 0 },
+      { "name": "Pesca", "slots": 1, "abilities": ["wisdom"], "modifier": -1 },
+      { "name": "Preparar Bebidas", "slots": 1, "abilities": ["intelligence"], "modifier": 0 },
+      { "name": "Preparar Fogueira", "slots": 1, "abilities": ["wisdom"], "modifier": -1 },
+      { "name": "Sapataria", "slots": 1, "abilities": ["dexterity"], "modifier": 0 },
+      { "name": "Senso de Direção", "slots": 1, "abilities": ["wisdom"], "modifier": 1 },
+      { "name": "Senso do Clima", "slots": 1, "abilities": ["wisdom"], "modifier": -1 },
+      { "name": "Talento Artístico", "slots": 1, "abilities": ["wisdom"], "modifier": 0 },
+      { "name": "Tecelagem", "slots": 1, "abilities": ["intelligence"], "modifier": -1 },
+      { "name": "Trabalhar em Pedra", "slots": 1, "abilities": ["strength"], "modifier": -2 },
+      { "name": "Treinar Animais", "slots": 1, "abilities": ["wisdom"], "modifier": 0 },
+      { "name": "Uso de Cordas", "slots": 1, "abilities": ["dexterity"], "modifier": 0 }
+    ],
+    "Priest": [
+      { "name": "Astrologia", "slots": 2, "abilities": ["intelligence"], "modifier": 0 },
+      { "name": "Conhecimento Místico", "slots": 1, "abilities": ["intelligence"], "modifier": -2 },
+      { "name": "Cura", "slots": 2, "abilities": ["wisdom"], "modifier": -2 },
+      { "name": "Engenharia", "slots": 2, "abilities": ["intelligence"], "modifier": -3 },
+      { "name": "Herbalismo", "slots": 2, "abilities": ["intelligence"], "modifier": -2 },
+      { "name": "História Antiga", "slots": 1, "abilities": ["intelligence"], "modifier": -1 },
+      { "name": "História Local", "slots": 1, "abilities": ["charisma"], "modifier": 0 },
+      { "name": "Idiomas Antigos", "slots": 1, "abilities": ["intelligence"], "modifier": 0 },
+      { "name": "Instrumento Musical", "slots": 1, "abilities": ["dexterity"], "modifier": -1 },
+      { "name": "Ler/Escrever", "slots": 1, "abilities": ["intelligence"], "modifier": 1 },
+      { "name": "Navegação", "slots": 1, "abilities": ["intelligence"], "modifier": -2 },
+      { "name": "Religião", "slots": 1, "abilities": ["wisdom"], "modifier": 0 },
+      { "name": "Vontade de Ferro", "slots": 2, "abilities": ["wisdom"], "modifier": -2 }
+    ],
+    "Warrior": [
+      { "name": "Caça", "slots": 1, "abilities": ["wisdom"], "modifier": -1 },
+      { "name": "Conduzir Carruagem", "slots": 1, "abilities": ["dexterity"], "modifier": 2 },
+      { "name": "Conhecimento dos Animais", "slots": 1, "abilities": ["intelligence"], "modifier": 0 },
+      { "name": "Correr", "slots": 1, "abilities": ["constitution"], "modifier": -6 },
+      { "name": "Fabricação de Arcos e Flechas", "slots": 1, "abilities": ["dexterity"], "modifier": -1 },
+      { "name": "Fazer Armaduras", "slots": 2, "abilities": ["intelligence"], "modifier": -2 },
+      { "name": "Forjar Armas", "slots": 3, "abilities": ["intelligence"], "modifier": -3 },
+      { "name": "Jogo", "slots": 1, "abilities": ["charisma"], "modifier": 0 },
+      { "name": "Lutar no Escuro", "slots": 2, "abilities": [], "modifier": null },
+      { "name": "Montanhismo", "slots": 1, "abilities": [], "modifier": null },
+      { "name": "Navegação", "slots": 1, "abilities": ["intelligence"], "modifier": -2 },
+      { "name": "Preparar Armadilhas", "slots": 1, "abilities": ["dexterity"], "modifier": -1 },
+      { "name": "Rapidez", "slots": 2, "abilities": ["dexterity"], "modifier": 0 },
+      { "name": "Rastrear", "slots": 2, "abilities": ["wisdom"], "modifier": 0 },
+      { "name": "Sobrevivência", "slots": 2, "abilities": ["intelligence"], "modifier": 0 },
+      { "name": "Vigor", "slots": 2, "abilities": ["constitution"], "modifier": 0, "flag": "*" }
+    ],
+    "Wizard": [
+      { "name": "Astrologia", "slots": 2, "abilities": ["intelligence"], "modifier": 0 },
+      { "name": "Conhecimento Místico", "slots": 1, "abilities": ["intelligence"], "modifier": -2 },
+      { "name": "Engenharia", "slots": 2, "abilities": ["intelligence"], "modifier": -3 },
+      { "name": "Herbalismo", "slots": 2, "abilities": ["intelligence"], "modifier": -2 },
+      { "name": "História Antiga", "slots": 1, "abilities": ["intelligence"], "modifier": -1 },
+      { "name": "Idiomas Antigos", "slots": 1, "abilities": ["intelligence"], "modifier": 0 },
+      { "name": "Lapidação", "slots": 2, "abilities": ["dexterity"], "modifier": -2 },
+      { "name": "Ler/Escrever", "slots": 1, "abilities": ["intelligence"], "modifier": 1 },
+      { "name": "Navegação", "slots": 1, "abilities": ["intelligence"], "modifier": -2 },
+      { "name": "Religião", "slots": 1, "abilities": ["wisdom"], "modifier": 0 }
+    ],
+    "Rogue": [
+      { "name": "Acrobacia", "slots": 1, "abilities": ["dexterity"], "modifier": 0 },
+      { "name": "Alerta", "slots": 1, "abilities": ["wisdom"], "modifier": 1 },
+      { "name": "Andar na Corda Bamba", "slots": 1, "abilities": ["dexterity"], "modifier": 0 },
+      { "name": "Avaliação", "slots": 1, "abilities": ["intelligence"], "modifier": 0 },
+      { "name": "Disfarce", "slots": 1, "abilities": ["charisma"], "modifier": -1 },
+      { "name": "Falsificação", "slots": 1, "abilities": ["dexterity"], "modifier": -1 },
+      { "name": "História Antiga", "slots": 1, "abilities": ["intelligence"], "modifier": -1 },
+      { "name": "História Local", "slots": 1, "abilities": ["charisma"], "modifier": 0 },
+      { "name": "Instrumento Musical", "slots": 1, "abilities": ["dexterity"], "modifier": -1 },
+      { "name": "Jogo", "slots": 1, "abilities": ["charisma"], "modifier": 0 },
+      { "name": "Lapidação", "slots": 2, "abilities": ["dexterity"], "modifier": -2 },
+      { "name": "Leitura de Lábios", "slots": 2, "abilities": ["intelligence"], "modifier": -2 },
+      { "name": "Lutar no Escuro", "slots": 2, "abilities": [], "modifier": null },
+      { "name": "Malabarismo", "slots": 1, "abilities": ["dexterity"], "modifier": -1 },
+      { "name": "Preparar Armadilhas", "slots": 1, "abilities": ["dexterity"], "modifier": -1 },
+      { "name": "Saltar", "slots": 1, "abilities": ["strength"], "modifier": 0 },
+      { "name": "Ventriloquismo", "slots": 1, "abilities": ["intelligence"], "modifier": -2 }
+    ]
+  }
+}

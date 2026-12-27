@@ -1,0 +1,228 @@
+{
+  "Dwarf": {
+    "name_pt": "Anão",
+    "name_en": "Dwarf",
+    "limits": {
+      "strength": { "min": 8, "max": 18 },
+      "dexterity": { "min": 3, "max": 17 },
+      "constitution": { "min": 11, "max": 18 },
+      "intelligence": { "min": 3, "max": 18 },
+      "wisdom": { "min": 3, "max": 18 },
+      "charisma": { "min": 3, "max": 17 }
+    },
+    "modifiers": {
+      "constitution": 1,
+      "charisma": -1
+    },
+    "age": {
+      "base": 40,
+      "variation": "5d6",
+      "max_base": 250,
+      "max_variation": "2d100"
+    },
+    "height": {
+      "base_male": 109,
+      "base_female": 104,
+      "modifier": "2d10"
+    },
+    "weight": {
+      "base_male": 59,
+      "base_female": 48,
+      "modifier": "2d10"
+    },
+    "movement": {
+      "base": 6,
+      "outdoor_m": 60,
+      "indoor_combat_m": 18
+    },
+    "notes": []
+  },
+  "Elf": {
+    "name_pt": "Elfo",
+    "name_en": "Elf",
+    "limits": {
+      "strength": { "min": 3, "max": 18 },
+      "dexterity": { "min": 6, "max": 18 },
+      "constitution": { "min": 7, "max": 18 },
+      "intelligence": { "min": 8, "max": 18 },
+      "wisdom": { "min": 3, "max": 18 },
+      "charisma": { "min": 8, "max": 18 }
+    },
+    "modifiers": {
+      "dexterity": 1,
+      "constitution": -1
+    },
+    "age": {
+      "base": 100,
+      "variation": "5d6",
+      "max_base": 350,
+      "max_variation": "4d100"
+    },
+    "height": {
+      "base_male": 140,
+      "base_female": 127,
+      "modifier": "2d10"
+    },
+    "weight": {
+      "base_male": 41,
+      "base_female": 32,
+      "modifier": "1d12"
+    },
+    "movement": {
+      "base": 12,
+      "outdoor_m": 120,
+      "indoor_combat_m": 36
+    },
+    "notes": [
+      "Ao atingir a idade máxima, o elfo não morre. Ele se sente compelido a migrar para uma terra misteriosa, deixando o mundo dos homens."
+    ]
+  },
+  "Gnome": {
+    "name_pt": "Gnomo",
+    "name_en": "Gnome",
+    "limits": {
+      "strength": { "min": 6, "max": 18 },
+      "dexterity": { "min": 3, "max": 18 },
+      "constitution": { "min": 8, "max": 18 },
+      "intelligence": { "min": 6, "max": 18 },
+      "wisdom": { "min": 3, "max": 18 },
+      "charisma": { "min": 3, "max": 18 }
+    },
+    "modifiers": {
+      "intelligence": 1,
+      "wisdom": -1
+    },
+    "age": {
+      "base": 60,
+      "variation": "3d12",
+      "max_base": 200,
+      "max_variation": "3d100"
+    },
+    "height": {
+      "base_male": 97,
+      "base_female": 91,
+      "modifier": "2d6"
+    },
+    "weight": {
+      "base_male": 33,
+      "base_female": 31,
+      "modifier": "1d10"
+    },
+    "movement": {
+      "base": 6,
+      "outdoor_m": 60,
+      "indoor_combat_m": 18
+    },
+    "notes": []
+  },
+  "Half-Elf": {
+    "name_pt": "Meio-Elfo",
+    "name_en": "Half-Elf",
+    "limits": {
+      "strength": { "min": 3, "max": 18 },
+      "dexterity": { "min": 6, "max": 18 },
+      "constitution": { "min": 6, "max": 18 },
+      "intelligence": { "min": 4, "max": 18 },
+      "wisdom": { "min": 3, "max": 18 },
+      "charisma": { "min": 3, "max": 18 }
+    },
+    "modifiers": {},
+    "age": {
+      "base": 15,
+      "variation": "1d6",
+      "max_base": 125,
+      "max_variation": "3d100"
+    },
+    "height": {
+      "base_male": 152,
+      "base_female": 147,
+      "modifier": "4d6"
+    },
+    "weight": {
+      "base_male": 50,
+      "base_female": 39,
+      "modifier": "2d8"
+    },
+    "movement": {
+      "base": 12,
+      "outdoor_m": 120,
+      "indoor_combat_m": 36
+    },
+    "notes": []
+  },
+  "Halfling": {
+    "name_pt": "Halfling",
+    "name_en": "Halfling",
+    "limits": {
+      "strength": { "min": 7, "max": 18 },
+      "dexterity": { "min": 7, "max": 18 },
+      "constitution": { "min": 10, "max": 18 },
+      "intelligence": { "min": 6, "max": 18 },
+      "wisdom": { "min": 3, "max": 17 },
+      "charisma": { "min": 3, "max": 18 }
+    },
+    "modifiers": {
+      "dexterity": 1,
+      "strength": -1
+    },
+    "age": {
+      "base": 20,
+      "variation": "3d4",
+      "max_base": 100,
+      "max_variation": "1d100"
+    },
+    "height": {
+      "base_male": 81,
+      "base_female": 76,
+      "modifier": "4d8"
+    },
+    "weight": {
+      "base_male": 24,
+      "base_female": 22,
+      "modifier": "2d4"
+    },
+    "movement": {
+      "base": 6,
+      "outdoor_m": 60,
+      "indoor_combat_m": 18
+    },
+    "notes": [
+      "Halflings não jogam dados para obter força extraordinária"
+    ]
+  },
+  "Human": {
+    "name_pt": "Humano",
+    "name_en": "Human",
+    "limits": {
+      "strength": { "min": 3, "max": 18 },
+      "dexterity": { "min": 3, "max": 18 },
+      "constitution": { "min": 3, "max": 18 },
+      "intelligence": { "min": 3, "max": 18 },
+      "wisdom": { "min": 3, "max": 18 },
+      "charisma": { "min": 3, "max": 18 }
+    },
+    "modifiers": {},
+    "age": {
+      "base": 18,
+      "variation": "1d4",
+      "max_base": 90,
+      "max_variation": "2d20"
+    },
+    "height": {
+      "base_male": 152,
+      "base_female": 150,
+      "modifier": "4d10"
+    },
+    "weight": {
+      "base_male": 63,
+      "base_female": 45,
+      "modifier": "3d10"
+    },
+    "movement": {
+      "base": 12,
+      "outdoor_m": 120,
+      "indoor_combat_m": 36
+    },
+    "notes": []
+  }
+}

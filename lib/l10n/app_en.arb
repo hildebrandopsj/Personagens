@@ -1,0 +1,655 @@
+{
+  "@@locale": "en",
+  "appTitle": "AD&D 2e Manager",
+  "loadingRules": "Loading rule tables...",
+  "errorLoadingRules": "Error loading JSON tables:\n{error}",
+  "@errorLoadingRules": {
+    "placeholders": {
+      "error": { "type": "String" }
+    }
+  },
+  "retry": "Try again",
+  "toggleLanguageTooltip": "Switch language (PT/EN)",
+  "tabStatus": "Status",
+  "tabSkills": "Skills",
+  "tabMagic": "Magic",
+  "tabInventory": "Inventory",
+  "diceRollerTitle": "Dice Roller",
+  "diceFormulaLabel": "Formula (e.g. 2d10+4)",
+  "rollButton": "Roll",
+  "raceLabel": "Race",
+  "classLabel": "Class",
+  "levelLabel": "Lv. {level}",
+  "@levelLabel": {
+    "placeholders": {
+      "level": { "type": "int" }
+    }
+  },
+  "levelAndXp": "Level {level}  •  {xp} XP",
+  "@levelAndXp": {
+    "placeholders": {
+      "level": { "type": "int" },
+      "xp": { "type": "int" }
+    }
+  },
+  "xpButton": "XP",
+  "nextLevelAt": "Next level at {xp} XP",
+  "@nextLevelAt": {
+    "placeholders": {
+      "xp": { "type": "int" }
+    }
+  },
+  "addXpTitle": "Add Experience (XP)",
+  "xpAmountLabel": "XP amount",
+  "xpAmountHint": "e.g. 2500",
+  "xpAddedMessage": "+{delta} XP added! Total: {total}",
+  "@xpAddedMessage": {
+    "placeholders": {
+      "delta": { "type": "int" },
+      "total": { "type": "int" }
+    }
+  },
+  "levelUpTitle": "Reached Level {level}!",
+  "@levelUpTitle": {
+    "placeholders": {
+      "level": { "type": "int" }
+    }
+  },
+  "levelUpSubtitle": "What needs to be reviewed on the sheet:",
+  "gotIt": "Got it",
+  "cancel": "Cancel",
+  "apply": "Apply",
+  "save": "Save",
+  "add": "Add",
+  "close": "Close",
+  "hpShort": "HP",
+  "acShort": "AC",
+  "acBase": "Base {value}",
+  "@acBase": {
+    "placeholders": {
+      "value": { "type": "int" }
+    }
+  },
+  "thac0Short": "THAC0",
+  "attacksPerRoundShort": "{value} atk/rd",
+  "@attacksPerRoundShort": {
+    "placeholders": {
+      "value": { "type": "String" }
+    }
+  },
+  "babShort": "BAB +{value}",
+  "@babShort": {
+    "placeholders": {
+      "value": { "type": "int" }
+    }
+  },
+  "notAvailable": "N/A",
+  "abilitiesTitle": "Abilities",
+  "attrStrength": "Strength",
+  "attrDexterity": "Dexterity",
+  "attrConstitution": "Constitution",
+  "attrIntelligence": "Intelligence",
+  "attrWisdom": "Wisdom",
+  "attrCharisma": "Charisma",
+  "strSummary": "Hit {hit} • Dmg {dmg}",
+  "@strSummary": {
+    "placeholders": {
+      "hit": { "type": "String" },
+      "dmg": { "type": "String" }
+    }
+  },
+  "dexSummary": "React {react} • Def {def}",
+  "@dexSummary": {
+    "placeholders": {
+      "react": { "type": "String" },
+      "def": { "type": "String" }
+    }
+  },
+  "conSummary": "HP {hp} • Shock {shock}%",
+  "@conSummary": {
+    "placeholders": {
+      "hp": { "type": "String" },
+      "shock": { "type": "int" }
+    }
+  },
+  "intSummary": "Lang {langs} • Learn {learn}%",
+  "@intSummary": {
+    "placeholders": {
+      "langs": { "type": "int" },
+      "learn": { "type": "int" }
+    }
+  },
+  "wisSummary": "Magic Def {mdef} • Fail {fail}%",
+  "@wisSummary": {
+    "placeholders": {
+      "mdef": { "type": "String" },
+      "fail": { "type": "int" }
+    }
+  },
+  "chaSummary": "Allies {allies} • React {react}",
+  "@chaSummary": {
+    "placeholders": {
+      "allies": { "type": "int" },
+      "react": { "type": "String" }
+    }
+  },
+  "savingThrowsTitle": "Saving Throws",
+  "savingThrowsMissing": "Saving throws not registered for this class/level.",
+  "weaponsTitle": "Weapons & Attack Matrix",
+  "weaponsSubtitle": "Tap a weapon to see required rolls against AC 10 to -10.",
+  "noWeapons": "No weapons registered.",
+  "thac0Missing": "Base THAC0 for this class is not yet registered in classes.json.",
+  "thac0MissingShort": "Base THAC0 not registered for this class",
+  "effectiveThac0": "Effective THAC0: {value} (STR {str})",
+  "@effectiveThac0": {
+    "placeholders": {
+      "value": { "type": "int" },
+      "str": { "type": "String" }
+    }
+  },
+  "weaponMatrixHeader": "{weapon} — Effective THAC0: {value}",
+  "@weaponMatrixHeader": {
+    "placeholders": {
+      "weapon": { "type": "String" },
+      "value": { "type": "int" }
+    }
+  },
+  "weaponMatrixSubtitle": "Minimum d20 roll needed to hit each Armor Class (AC 10 to -10).",
+  "armorClassRow": "AC {ac}",
+  "@armorClassRow": {
+    "placeholders": {
+      "ac": { "type": "int" }
+    }
+  },
+  "critOnly": "20 (nat 20 only)",
+  "rangerSkillsTitle": "Ranger Skills",
+  "hideInShadows": "Hide in Shadows",
+  "moveSilently": "Move Silently",
+  "proficienciesTitle": "Proficiencies",
+  "proficienciesSubtitle": "Tap a proficiency to read its description and roll a check (d20 ≤ target).",
+  "noProficiencies": "No proficiencies registered.",
+  "targetCheck": "{ability} • Target ≤ {target}",
+  "@targetCheck": {
+    "placeholders": {
+      "ability": { "type": "String" },
+      "target": { "type": "int" }
+    }
+  },
+  "abilityLabelValue": "Ability: {ability} ({score})",
+  "@abilityLabelValue": {
+    "placeholders": {
+      "ability": { "type": "String" },
+      "score": { "type": "int" }
+    }
+  },
+  "modifierSuffix": "  •  Modifier: {mod}",
+  "@modifierSuffix": {
+    "placeholders": {
+      "mod": { "type": "String" }
+    }
+  },
+  "noDescription": "No description registered.",
+  "rollCheckButton": "Roll Check",
+  "checkResultSuccess": "{name}: d20 = {roll} (target ≤ {target}) — SUCCESS!",
+  "@checkResultSuccess": {
+    "placeholders": {
+      "name": { "type": "String" },
+      "roll": { "type": "int" },
+      "target": { "type": "int" }
+    }
+  },
+  "checkResultFailure": "{name}: d20 = {roll} (target ≤ {target}) — FAILURE.",
+  "@checkResultFailure": {
+    "placeholders": {
+      "name": { "type": "String" },
+      "roll": { "type": "int" },
+      "target": { "type": "int" }
+    }
+  },
+  "spellSlotsTitle": "Spell Slots",
+  "restButton": "Rest",
+  "addSpellTooltip": "Add spell",
+  "noSpellSlots": "This class/level has no registered spell slots.",
+  "casterLevel": "Caster Level: {level}",
+  "@casterLevel": {
+    "placeholders": {
+      "level": { "type": "int" }
+    }
+  },
+  "spellbookTitle": "Spellbook / Prayers",
+  "noSpells": "No spells recorded in the spellbook.",
+  "addSpellTitle": "Add Spell",
+  "spellNameLabel": "Spell name",
+  "circleLabel": "Circle",
+  "circleOption": "Circle {circle}",
+  "@circleOption": {
+    "placeholders": {
+      "circle": { "type": "int" }
+    }
+  },
+  "descriptionOptionalLabel": "Description (optional)",
+  "memorizeSpell": "Memorize spell",
+  "forgetSpell": "Unmemorize",
+  "markCast": "Mark as cast",
+  "restoreSpell": "Restore spell",
+  "encumbranceLight": "Light Load",
+  "encumbranceHeavy": "Heavy Load",
+  "encumbranceOverloaded": "Overloaded!",
+  "carriedWeightLabel": "Load: {weight} kg",
+  "@carriedWeightLabel": {
+    "placeholders": {
+      "weight": { "type": "String" }
+    }
+  },
+  "weightLimitsLabel": "Allowance: {allowance} kg  •  Max Press: {maxPress} kg",
+  "@weightLimitsLabel": {
+    "placeholders": {
+      "allowance": { "type": "String" },
+      "maxPress": { "type": "String" }
+    }
+  },
+  "baseArmorAcLabel": "Base Armor AC: {value}",
+  "@baseArmorAcLabel": {
+    "placeholders": {
+      "value": { "type": "int" }
+    }
+  },
+  "effectiveAcLabel": "Effective AC (with Dexterity): {value}",
+  "@effectiveAcLabel": {
+    "placeholders": {
+      "value": { "type": "int" }
+    }
+  },
+  "equipmentTitle": "Equipment",
+  "addItemTooltip": "Add item",
+  "addItemTitle": "Add Item",
+  "itemNameLabel": "Item name",
+  "qtyLabel": "Qty.",
+  "unitWeightLabel": "Unit weight (kg)",
+  "noItems": "No items in inventory.",
+  "equipItem": "Equip",
+  "unequipItem": "Unequip",
+  "totalWeightLabel": "Total weight: {weight} kg",
+  "@totalWeightLabel": {
+    "placeholders": {
+      "weight": { "type": "String" }
+    }
+  },
+  "removeItem": "Remove",
+  "exportPdfTooltip": "Export A4 PDF",
+  "pdfPreviewTitle": "Character Sheet (A4 PDF)",
+  "editNameTitle": "Edit Character Name",
+  "characterNameLabel": "Character name",
+  "rollAbilitiesButton": "Roll",
+  "rollAbilitiesTitle": "Roll Ability Scores",
+  "rollMethodLabel": "Generation method",
+  "method1Label": "Method I — 3d6 in order",
+  "method2Label": "Method II — 3d6 twice (best) in order",
+  "method3Label": "Method III — 3d6 (assign freely)",
+  "method4Label": "Method IV — 3d6 ×12 (best 6, assign)",
+  "method5Label": "Method V — 4d6 drop lowest (assign)",
+  "discardedRollsLabel": "Discarded: {values}",
+  "@discardedRollsLabel": {
+    "placeholders": {
+      "values": { "type": "String" }
+    }
+  },
+  "applyRacialModifiers": "Apply racial modifiers",
+  "assignRollHint": "Select rolled value",
+  "rollExceptionalStr": "Roll 18/xx (d100)",
+  "exceptionalStrLabel": "Exceptional STR (18/xx)",
+  "halflingNoExceptionalStr": "Halflings cannot roll exceptional Strength.",
+  "editScoreLabel": "Score",
+  "abilityHitProb": "Hit Probability",
+  "abilityDamageAdj": "Damage Adjustment",
+  "abilityWeightAllowance": "Weight Allowance",
+  "abilityMaxPress": "Max Press",
+  "abilityOpenDoors": "Open Doors",
+  "abilityBendBars": "Bend Bars / Lift Gates",
+  "abilityReactionAdj": "Reaction Adjustment",
+  "abilityMissileAdj": "Missile Attack Adj.",
+  "abilityDefensiveAdj": "Defensive Adjustment",
+  "abilityHpAdj": "HP Adjustment",
+  "abilityHpAdjWarrior": "HP Adj. (Warrior)",
+  "abilitySystemShock": "System Shock",
+  "abilityResurrection": "Resurrection Survival",
+  "abilityPoisonSave": "Poison Save Adj.",
+  "abilityRegeneration": "Regeneration",
+  "abilityMinHpRoll": "Min. Hit Die Roll",
+  "abilityLanguages": "Languages",
+  "abilityMaxSpellLevel": "Max Spell Level",
+  "abilityLearnSpell": "Chance to Learn Spell",
+  "abilityMaxSpellsPerLevel": "Max Spells / Level",
+  "abilityIllusionImmunity": "Illusion Immunity",
+  "abilityMagicDefense": "Magic Defense Adj.",
+  "abilityBonusSpells": "Bonus Spells (Circles)",
+  "abilitySpellFailure": "Spell Failure Chance",
+  "abilitySpellImmunity": "Spell Immunity",
+  "abilityMaxHenchmen": "Max Henchmen",
+  "abilityLoyaltyBase": "Loyalty Base",
+  "abilityAll": "All",
+  "abilityNone": "None",
+  "raceLimitWarning": "Outside racial limits ({min}–{max})",
+  "@raceLimitWarning": {
+    "placeholders": {
+      "min": { "type": "int" },
+      "max": { "type": "int" }
+    }
+  },
+  "classRequirementNotMet": "Does not meet {cls} minimums",
+  "@classRequirementNotMet": {
+    "placeholders": {
+      "cls": { "type": "String" }
+    }
+  },
+  "classRequirementMet": "Meets {cls} minimums",
+  "@classRequirementMet": {
+    "placeholders": {
+      "cls": { "type": "String" }
+    }
+  },
+  "circlePrefix": "Circle {circle}",
+  "@circlePrefix": {
+    "placeholders": {
+      "circle": { "type": "int" }
+    }
+  },
+  "notesLabel": "Notes",
+  "edit": "Edit",
+  "delete": "Delete",
+  "addWeaponTitle": "Add Weapon",
+  "weaponNameLabel": "Weapon name",
+  "addProficiencyTitle": "Add Proficiency",
+  "editProficiencyTitle": "Edit Proficiency",
+  "proficiencyNameLabel": "Proficiency name",
+  "abilityFieldLabel": "Ability",
+  "modifierFieldLabel": "Modifier",
+  "slotsFieldLabel": "Slots",
+  "turnUndeadTitle": "Turn Undead (Power of Faith)",
+  "turnUndeadSubtitle": "Effective turning level: {level}  •  Roll 1d20 (T = Turn, D = Destroy)",
+  "@turnUndeadSubtitle": {
+    "placeholders": {
+      "level": { "type": "int" }
+    }
+  },
+  "turnUndeadAutoTurn": "T (auto)",
+  "turnUndeadAutoDestroy": "D (destroy)",
+  "turnUndeadAutoDestroyStar": "D* (enhanced)",
+  "turnUndeadResultSuccess": "Turn {undead}: d20 = {roll} (needed {target}+) — SUCCESS!",
+  "@turnUndeadResultSuccess": {
+    "placeholders": {
+      "undead": { "type": "String" },
+      "roll": { "type": "int" },
+      "target": { "type": "int" }
+    }
+  },
+  "turnUndeadResultFailure": "Turn {undead}: d20 = {roll} (needed {target}+) — FAILURE.",
+  "@turnUndeadResultFailure": {
+    "placeholders": {
+      "undead": { "type": "String" },
+      "roll": { "type": "int" },
+      "target": { "type": "int" }
+    }
+  },
+  "thiefSkillsTitle": "Thief Skills",
+  "thiefSkillsPoints": "Points spent: {spent} / {budget}",
+  "@thiefSkillsPoints": {
+    "placeholders": {
+      "spent": { "type": "int" },
+      "budget": { "type": "int" }
+    }
+  },
+  "thiefSkillBreakdown": "Base {base}% + {points} pts",
+  "@thiefSkillBreakdown": {
+    "placeholders": {
+      "base": { "type": "int" },
+      "points": { "type": "int" }
+    }
+  },
+  "thiefSkillCheckSuccess": "{skill}: d100 = {roll} (≤ {target}%) — SUCCESS!",
+  "@thiefSkillCheckSuccess": {
+    "placeholders": {
+      "skill": { "type": "String" },
+      "roll": { "type": "int" },
+      "target": { "type": "int" }
+    }
+  },
+  "thiefSkillCheckFailure": "{skill}: d100 = {roll} (≤ {target}%) — FAILURE.",
+  "@thiefSkillCheckFailure": {
+    "placeholders": {
+      "skill": { "type": "String" },
+      "roll": { "type": "int" },
+      "target": { "type": "int" }
+    }
+  },
+  "physicalCharacteristicsTitle": "Physical Characteristics",
+  "rollPhysicalButton": "Roll Age/Height/Weight",
+  "physicalRolledMessage": "Rolled: Age {age} (max ~{maxAge}), {height} cm, {weight} kg",
+  "@physicalRolledMessage": {
+    "placeholders": {
+      "age": { "type": "int" },
+      "maxAge": { "type": "int" },
+      "height": { "type": "int" },
+      "weight": { "type": "String" }
+    }
+  },
+  "genderLabel": "Gender",
+  "genderMale": "Male",
+  "genderFemale": "Female",
+  "ageLabel": "Age",
+  "heightLabel": "Height (cm)",
+  "weightLabel": "Weight (kg)",
+  "eyeColorLabel": "Eye color",
+  "hairColorLabel": "Hair color",
+  "generalAppearanceLabel": "General appearance",
+  "backstoryTitle": "Backstory",
+  "backstoryHint": "Write your character's history, origins, and motivations...",
+  "eventLogTitle": "Event Log",
+  "eventLogHint": "Record important sessions, quests, items found, and milestones...",
+  "specialistSchoolLabel": "Specialist School",
+  "oppositionSchoolsLabel": "Opposition schools: {schools}",
+  "@oppositionSchoolsLabel": {
+    "placeholders": {
+      "schools": { "type": "String" }
+    }
+  },
+  "startingGoldTitle": "Gold (gp)",
+  "rollGoldButton": "Roll Starting",
+  "goldRolledMessage": "Rolled starting gold: {gold} gp",
+  "@goldRolledMessage": {
+    "placeholders": {
+      "gold": { "type": "int" }
+    }
+  },
+  "editGoldTitle": "Edit Gold (gp)",
+  "armorTypeLabel": "Armor (Thief Skills)",
+  "proficiencySlotsSummary": "Weapon slots: {wUsed}/{wMax} (pen. {pen})  •  Non-weapon: {nwUsed}/{nwMax}",
+  "@proficiencySlotsSummary": {
+    "placeholders": {
+      "wUsed": { "type": "int" },
+      "wMax": { "type": "int" },
+      "pen": { "type": "int" },
+      "nwUsed": { "type": "int" },
+      "nwMax": { "type": "int" }
+    }
+  },
+  "catalogTab": "Catalog",
+  "manualTab": "Manual",
+  "armorsTab": "Armor",
+  "gearTab": "Gear",
+  "animalsTab": "Animals",
+  "clothingTab": "Clothing",
+  "searchHint": "Search...",
+  "applyArmorAcButton": "Set base AC {ac}",
+  "@applyArmorAcButton": {
+    "placeholders": {
+      "ac": { "type": "int" }
+    }
+  },
+  "movementRateTitle": "Movement Rate",
+  "movementCurrent": "Current: {base} (Outdoor {outdoor} m • Indoor/Combat {indoor} m)",
+  "@movementCurrent": {
+    "placeholders": {
+      "base": { "type": "int" },
+      "outdoor": { "type": "int" },
+      "indoor": { "type": "int" }
+    }
+  },
+  "movementVariationsLabel": "Load variations:",
+  "movementTierNone": "Unencumbered (≤ {kg} kg)",
+  "@movementTierNone": {
+    "placeholders": { "kg": { "type": "String" } }
+  },
+  "movementTierModerate": "Moderate (≤ {kg} kg)",
+  "@movementTierModerate": {
+    "placeholders": { "kg": { "type": "String" } }
+  },
+  "movementTierHeavy": "Heavy (≤ {kg} kg)",
+  "@movementTierHeavy": {
+    "placeholders": { "kg": { "type": "String" } }
+  },
+  "movementTierOverloaded": "Overloaded (> {kg} kg)",
+  "@movementTierOverloaded": {
+    "placeholders": { "kg": { "type": "String" } }
+  },
+  "weaponBonusesLabel": "THAC0 {thac0} • Hit {hit} • Dmg {dmg}",
+  "@weaponBonusesLabel": {
+    "placeholders": {
+      "thac0": { "type": "int" },
+      "hit": { "type": "String" },
+      "dmg": { "type": "String" }
+    }
+  },
+  "weaponBonusesNoThac0": "Hit {hit} • Dmg {dmg} (base THAC0 missing)",
+  "@weaponBonusesNoThac0": {
+    "placeholders": {
+      "hit": { "type": "String" },
+      "dmg": { "type": "String" }
+    }
+  },
+  "specialistChipLabel": "Specialist (2 pts: +1 Hit / +2 Dmg)",
+  "rollD20Button": "Roll d20",
+  "attackHitAcResult": "{weapon}: d20 = {roll} → Hit AC {ac} (Dmg {dmg})",
+  "@attackHitAcResult": {
+    "placeholders": {
+      "weapon": { "type": "String" },
+      "roll": { "type": "int" },
+      "ac": { "type": "int" },
+      "dmg": { "type": "String" }
+    }
+  },
+  "attackCritResult": "{weapon}: d20 = 20 (CRITICAL!) → Hits AC {ac} or better (Dmg {dmg})",
+  "@attackCritResult": {
+    "placeholders": {
+      "weapon": { "type": "String" },
+      "ac": { "type": "int" },
+      "dmg": { "type": "String" }
+    }
+  },
+  "attackFumbleResult": "{weapon}: d20 = 1 → Automatic MISS!",
+  "@attackFumbleResult": {
+    "placeholders": {
+      "weapon": { "type": "String" }
+    }
+  },
+  "rosterTitle": "Characters",
+  "newCharacterButton": "New Character",
+  "createCharacterTitle": "Create Character",
+  "alignmentLabel": "Alignment (optional)",
+  "noCharactersSaved": "No characters saved yet. Tap + to create one.",
+  "saveCharacterTooltip": "Save character",
+  "characterSavedMessage": "{name} saved!",
+  "@characterSavedMessage": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "exportJsonAction": "Export JSON",
+  "exportPdfAction": "Export PDF (A4)",
+  "importJsonTooltip": "Import character JSON",
+  "importJsonTitle": "Import Character (JSON)",
+  "importJsonHint": "Paste the exported character JSON here...",
+  "importButton": "Import",
+  "importSuccessMessage": "Imported {name}!",
+  "@importSuccessMessage": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "importErrorMessage": "Failed to import JSON: {error}",
+  "@importErrorMessage": {
+    "placeholders": {
+      "error": { "type": "String" }
+    }
+  },
+  "copiedToClipboard": "JSON copied to clipboard!",
+  "copyButton": "Copy",
+  "duplicateAction": "Duplicate",
+  "deleteCharacterTitle": "Delete character?",
+  "deleteCharacterBody": "Remove {name} from saved characters?",
+  "@deleteCharacterBody": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "createButton": "Create",
+  "spellLimitReached": "Spell limit reached for Circle {circle} (max {max}).",
+  "@spellLimitReached": {
+    "placeholders": {
+      "circle": { "type": "int" },
+      "max": { "type": "int" }
+    }
+  },
+  "proficiencySlotsSummaryWithLang": "Weapon slots: {wUsed}/{wMax} (pen. {pen})  •  General: {nwUsed}/{nwMax} ({base} base + {lang} INT)",
+  "@proficiencySlotsSummaryWithLang": {
+    "placeholders": {
+      "wUsed": { "type": "int" },
+      "wMax": { "type": "int" },
+      "pen": { "type": "int" },
+      "nwUsed": { "type": "int" },
+      "nwMax": { "type": "int" },
+      "base": { "type": "int" },
+      "lang": { "type": "int" }
+    }
+  },
+  "rollHitDiceTitle": "Roll Hit Dice",
+  "rollHitDiceBody": "Hit Die: {die} (current HD: {notation})  •  CON bonus/die: {bonus}",
+  "@rollHitDiceBody": {
+    "placeholders": {
+      "die": { "type": "String" },
+      "notation": { "type": "String" },
+      "bonus": { "type": "String" }
+    }
+  },
+  "rollOneHitDieButton": "+1 Level",
+  "rollAllHitDiceButton": "Reroll All",
+  "hitDieUnavailable": "Hit Die not registered for this class.",
+  "hitDieRolledOne": "Rolled 1{die} = {roll} ({bonus} CON) → +{gained} HP!",
+  "@hitDieRolledOne": {
+    "placeholders": {
+      "die": { "type": "String" },
+      "roll": { "type": "int" },
+      "bonus": { "type": "String" },
+      "gained": { "type": "int" }
+    }
+  },
+  "hitDieRolledAll": "Hit Dice rolled {rolls} → Max HP: {total}",
+  "@hitDieRolledAll": {
+    "placeholders": {
+      "rolls": { "type": "String" },
+      "total": { "type": "int" }
+    }
+  },
+  "damageSmLabel": "Dmg S/M",
+  "damageLLabel": "Dmg L",
+  "damageRolledResult": "{weapon} ({size}): {detail} ({bonus}) = {total} dmg",
+  "@damageRolledResult": {
+    "placeholders": {
+      "weapon": { "type": "String" },
+      "size": { "type": "String" },
+      "detail": { "type": "String" },
+      "bonus": { "type": "String" },
+      "total": { "type": "int" }
+    }
+  }
+}

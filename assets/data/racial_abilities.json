@@ -1,0 +1,250 @@
+{
+  "_comment": "Regras de formação: JSON padrão (não use comentários // ou /* */). 'races' mapeia raceId normalizado (dwarf, elf, gnome, halfling, half_elf, human) para uma lista de habilidades. Cada item exige: id (snake_case único), namePt, nameEn, descriptionPt, descriptionEn. Opcional: scenarios (array de IDs de cenário, ex.: ['core', 'dark_sun']; omitido ou vazio = disponível em todos).",
+  "_version": 1,
+  "races": {
+    "dwarf": [
+      {
+        "id": "magic_poison_resistance",
+        "namePt": "Resistência a Magia e Venenos",
+        "nameEn": "Magic & Poison Resistance",
+        "descriptionPt": "Bônus de Constituição (Tabela 9) nas salvaguardas contra varinhas, cajados, bastões mágicos, magias e venenos.",
+        "descriptionEn": "Constitution bonus (Table 9) to saving throws vs. wands, staves, rods, spells, and poison.",
+        "scenarios": ["core"]
+      },
+      {
+        "id": "combat_bonuses_penalties",
+        "namePt": "Bônus e Penalidades de Combate",
+        "nameEn": "Combat Bonuses & Penalties",
+        "descriptionPt": "+1 para acertar orcs, meio-orcs, goblins e hobgoblins em corpo a corpo; ogros, trolls, ogros magos, gigantes e titãs sofrem -4 nas jogadas de ataque contra o anão.",
+        "descriptionEn": "+1 to hit orcs, half-orcs, goblins, and hobgoblins in melee; ogres, trolls, ogre mages, giants, and titans suffer -4 to attack rolls.",
+        "scenarios": ["core"]
+      },
+      {
+        "id": "infravision",
+        "namePt": "Infravisão",
+        "nameEn": "Infravision",
+        "descriptionPt": "Alcance de até 18 metros no escuro.",
+        "descriptionEn": "Up to 60 ft (18 m) range in darkness.",
+        "scenarios": ["core"]
+      },
+      {
+        "id": "mining_skills",
+        "namePt": "Perícias de Mineração",
+        "nameEn": "Mining Skills",
+        "descriptionPt": "No subsolo (até 3 m; profundidade a qualquer momento), com tentativa deliberada em 1d6: inclinação/declive (1-5), novo túnel/passagem (1-5), paredes/salas deslizantes ou movediças (1-4), armadilhas de pedra/fossos/alçapões (1-3) e profundidade aproximada (1-3).",
+        "descriptionEn": "Underground (within 10 ft; depth anytime), deliberate 1d6 check: slope/grade (1-5), new tunnel/passage (1-5), sliding/shifting walls or rooms (1-4), stone traps/pits/trapdoors (1-3), approximate depth (1-3).",
+        "scenarios": ["core"]
+      },
+      {
+        "id": "spell_restriction",
+        "namePt": "Restrição Mágica",
+        "nameEn": "Spell Restriction",
+        "descriptionPt": "Nunca usa magias arcanas; magias de sacerdote são permitidas.",
+        "descriptionEn": "Never uses arcane spells; priest spells are permitted.",
+        "scenarios": ["core"]
+      },
+      {
+        "id": "magical_item_malfunction",
+        "namePt": "Mal funcionamento de Item Mágico",
+        "nameEn": "Magical Item Malfunction",
+        "descriptionPt": "20% de chance de falhar a cada uso em itens mágicos fora da classe (exceto armas, escudos, armaduras, manoplas e cintos; itens contínuos testam na 1ª vez do encontro; itens amaldiçoados são identificados ao falhar; clérigos anões não sofrem essa penalidade em itens de sacerdote).",
+        "descriptionEn": "20% failure chance per use on non-class magic items (except weapons, shields, armor, gauntlets, belts; continuous items check once per encounter; cursed items are recognized on failure; dwarf clerics are exempt on priest items).",
+        "scenarios": ["core"]
+      }
+    ],
+    "elf": [
+      {
+        "id": "sleep_charm_resistance",
+        "namePt": "Resistência a Sono e Encantos",
+        "nameEn": "Sleep & Charm Resistance",
+        "descriptionPt": "90% de resistência a sono e feitiços de encanto, além da salvaguarda normal.",
+        "descriptionEn": "90% resistance to sleep and charm spells, in addition to normal saving throws.",
+        "scenarios": ["core"]
+      },
+      {
+        "id": "attack_bonus",
+        "namePt": "Bônus de Ataque",
+        "nameEn": "Attack Bonus",
+        "descriptionPt": "+1 nas jogadas de ataque com qualquer arco (exceto besta), espada curta ou espada longa.",
+        "descriptionEn": "+1 to attack rolls with any bow (except crossbow), short sword, or long sword.",
+        "scenarios": ["core"]
+      },
+      {
+        "id": "surprise",
+        "namePt": "Surpresa",
+        "nameEn": "Surprise",
+        "descriptionPt": "Penalidade de -4 na jogada de surpresa dos oponentes (-2 se precisar abrir porta ou tela), exigindo ausência de armadura de metal e estar sozinho, a 27 m+ do grupo ou com grupo apenas de elfos/halflings sem armadura de metal.",
+        "descriptionEn": "-4 penalty to opponents' surprise rolls (-2 if opening a door or screen), requiring no metal armor and being alone, 90 ft+ (27 m+) away, or with an elf/halfling-only party without metal armor.",
+        "scenarios": ["core"]
+      },
+      {
+        "id": "infravision",
+        "namePt": "Infravisão",
+        "nameEn": "Infravision",
+        "descriptionPt": "Alcance de até 18 metros na escuridão.",
+        "descriptionEn": "Up to 60 ft (18 m) range in darkness.",
+        "scenarios": ["core"]
+      },
+      {
+        "id": "secret_door_detection",
+        "namePt": "Localização de Portas Secretas/Ocultas",
+        "nameEn": "Secret/Concealed Door Detection",
+        "descriptionPt": "1 em 1d6 ao passar a 3 m de porta oculta; na busca ativa, 1-2 em 1d6 para porta secreta e 1-3 em 1d6 para porta oculta.",
+        "descriptionEn": "1 in 1d6 passing within 10 ft of a concealed door; active search: 1-2 in 1d6 for secret doors and 1-3 in 1d6 for concealed doors.",
+        "scenarios": ["core"]
+      },
+      {
+        "id": "racial_compulsion",
+        "namePt": "Compulsão Racial",
+        "nameEn": "Racial Compulsion",
+        "descriptionPt": "Compulsão de partir dos reinos dos homens e mortais para um destino incerto.",
+        "descriptionEn": "Compulsion to depart the realms of men and mortals toward an uncertain fate.",
+        "scenarios": ["core"]
+      }
+    ],
+    "gnome": [
+      {
+        "id": "magic_resistance",
+        "namePt": "Resistência Mágica",
+        "nameEn": "Magic Resistance",
+        "descriptionPt": "+1 nas salvaguardas contra varinhas mágicas, cajados, bastões e magias a cada 3,5 pontos de Constituição (Tabela 9).",
+        "descriptionEn": "+1 to saving throws vs. wands, staves, rods, and spells per 3.5 Constitution points (Table 9).",
+        "scenarios": ["core"]
+      },
+      {
+        "id": "attack_bonus",
+        "namePt": "Bônus de Ataque",
+        "nameEn": "Attack Bonus",
+        "descriptionPt": "+1 em corpo a corpo contra kobolds ou goblins.",
+        "descriptionEn": "+1 in melee against kobolds or goblins.",
+        "scenarios": ["core"]
+      },
+      {
+        "id": "large_monster_attack_penalty",
+        "namePt": "Penalidade de Ataque em Monstros Grandes",
+        "nameEn": "Large Monster Attack Penalty",
+        "descriptionPt": "-4 nas jogadas de ataque de gnolls, bugbears, ogros, trolls, ogros magi, gigantes e titãs contra o gnomo.",
+        "descriptionEn": "-4 to attack rolls from gnolls, bugbears, ogres, trolls, ogre mages, giants, and titans.",
+        "scenarios": ["core"]
+      },
+      {
+        "id": "infravision",
+        "namePt": "Infravisão",
+        "nameEn": "Infravision",
+        "descriptionPt": "Alcance de até 18 m no escuro.",
+        "descriptionEn": "Up to 60 ft (18 m) range in darkness.",
+        "scenarios": ["core"]
+      },
+      {
+        "id": "subterranean_detection",
+        "namePt": "Detectar Características Subterrâneas",
+        "nameEn": "Subterranean Detection",
+        "descriptionPt": "Raio de 3 m (profundidade ou direção a qualquer momento), exigindo parada e concentração por 1 rodada: inclinação/desnível (1-5 em 1d6), paredes/tetos/pisos inseguros (1-7 em 1d10), profundidade aproximada (1-4 em 1d6) e direção aproximada (1-3 em 1d6).",
+        "descriptionEn": "10 ft radius (depth or direction anytime), requiring 1 round of concentration: slope/grade (1-5 on 1d6), unsafe walls/ceilings/floors (1-7 on 1d10), depth (1-4 on 1d6), direction (1-3 on 1d6).",
+        "scenarios": ["core"]
+      },
+      {
+        "id": "cursed_item_detection",
+        "namePt": "Detecção de Item Amaldiçoado",
+        "nameEn": "Cursed Item Detection",
+        "descriptionPt": "Percebe se o item é amaldiçoado caso ele não funcione.",
+        "descriptionEn": "Recognizes if an item is cursed when it fails to function.",
+        "scenarios": ["core"]
+      },
+      {
+        "id": "magical_item_failure",
+        "namePt": "Falha em Item Mágico",
+        "nameEn": "Magical Item Failure",
+        "descriptionPt": "20% de chance de falha ao ativar/usar itens mágicos, exceto armas, armaduras, escudos, itens de ilusionista e talentos ladinos (se for ladrão).",
+        "descriptionEn": "20% failure chance when activating/using magic items, except weapons, armor, shields, illusionist items, and thief skills (if a thief).",
+        "scenarios": ["core"]
+      }
+    ],
+    "halfling": [
+      {
+        "id": "magic_resistance",
+        "namePt": "Resistência Mágica",
+        "nameEn": "Magic Resistance",
+        "descriptionPt": "+1 nas salvaguardas contra varinhas, cajados, bastões e feitiços a cada 3,5 pontos de Constituição.",
+        "descriptionEn": "+1 to saving throws vs. wands, staves, rods, and spells per 3.5 Constitution points.",
+        "scenarios": ["core"]
+      },
+      {
+        "id": "poison_resistance",
+        "namePt": "Resistência a Venenos",
+        "nameEn": "Poison Resistance",
+        "descriptionPt": "Bônus de Constituição idêntico ao de resistência mágica (+1 a +5) contra venenos de todos os tipos.",
+        "descriptionEn": "Constitution bonus equal to magic save bonus (+1 to +5) against all poisons.",
+        "scenarios": ["core"]
+      },
+      {
+        "id": "sling_missile_talent",
+        "namePt": "Talento com Fundas e Armas Arremessáveis",
+        "nameEn": "Sling & Missile Talent",
+        "descriptionPt": "+1 nos testes de ataque com fundas e armas arremessáveis.",
+        "descriptionEn": "+1 to attack rolls with slings and thrown missiles.",
+        "scenarios": ["core"]
+      },
+      {
+        "id": "surprise",
+        "namePt": "Surpresa",
+        "nameEn": "Surprise",
+        "descriptionPt": "-4 nos testes de surpresa dos oponentes (-2 se abrir porta/barreira), sem armadura de metal e sozinho, com grupo apenas de halflings/elfos ou a 27 m+ do grupo.",
+        "descriptionEn": "-4 to opponents' surprise rolls (-2 if opening a door/barrier), no metal armor and alone, elf/halfling-only party, or 90 ft+ away.",
+        "scenarios": ["core"]
+      },
+      {
+        "id": "infravision_stout",
+        "namePt": "Infravisão (para Robustos)",
+        "nameEn": "Infravision (Stout)",
+        "descriptionPt": "15% de chance de infravisão normal (até 18 m); se falhar, 25% de chance de infravisão limitada (até 9 m) em linhagem mista com Robusto.",
+        "descriptionEn": "15% chance of normal infravision (60 ft); if failed, 25% chance of limited infravision (30 ft) for mixed Stout lineage.",
+        "scenarios": ["core"]
+      },
+      {
+        "id": "terrain_perception_stout",
+        "namePt": "Percepção de Terreno (para Robustos)",
+        "nameEn": "Terrain Perception (Stout)",
+        "descriptionPt": "Com concentração exclusiva e linhagem Robusto: inclinação (1-3 em 1d4) e direção (1-3 em 1d6).",
+        "descriptionEn": "With exclusive concentration and Stout lineage: slope (1-3 on 1d4) and direction (1-3 on 1d6).",
+        "scenarios": ["core"]
+      }
+    ],
+    "half_elf": [
+      {
+        "id": "charm_resistance",
+        "namePt": "Resistência a Encantos",
+        "nameEn": "Charm Resistance",
+        "descriptionPt": "30% de resistência a sono e feitiços de encanto.",
+        "descriptionEn": "30% resistance to sleep and charm spells.",
+        "scenarios": ["core"]
+      },
+      {
+        "id": "infravision",
+        "namePt": "Infravisão",
+        "nameEn": "Infravision",
+        "descriptionPt": "Alcance de até 18 m na escuridão.",
+        "descriptionEn": "Up to 60 ft (18 m) range in darkness.",
+        "scenarios": ["core"]
+      },
+      {
+        "id": "secret_door_detection",
+        "namePt": "Localização de Portas Secretas/Ocultas",
+        "nameEn": "Secret/Concealed Door Detection",
+        "descriptionPt": "1 em 1d6 ao passar a 3 m de porta oculta; na busca ativa, 1-2 em 1d6 para porta secreta e 1-3 em 1d6 para porta oculta.",
+        "descriptionEn": "1 in 1d6 passing within 10 ft of a concealed door; active search: 1-2 in 1d6 for secret doors and 1-3 in 1d6 for concealed doors.",
+        "scenarios": ["core"]
+      }
+    ],
+    "human": [
+      {
+        "id": "versatility",
+        "namePt": "Versatilidade",
+        "nameEn": "Versatility",
+        "descriptionPt": "Sem restrições raciais de classe e liberdade de alinhamento.",
+        "descriptionEn": "No racial class restrictions and full alignment freedom.",
+        "scenarios": ["core"]
+      }
+    ]
+  }
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "abjurer",
+    "specialist_pt": "Abjurante",
+    "specialist_en": "Abjurer",
+    "school_pt": "Abjuração",
+    "school_en": "Abjuration",
+    "allowed_races": ["Human"],
+    "min_requirements": { "wisdom": 15 },
+    "opposition_schools": ["Alteração", "Ilusão"]
+  },
+  {
+    "id": "conjurer",
+    "specialist_pt": "Conjurador",
+    "specialist_en": "Conjurer",
+    "school_pt": "Conjuração",
+    "school_en": "Conjuration/Summoning",
+    "allowed_races": ["Human", "Half-Elf"],
+    "min_requirements": { "constitution": 15 },
+    "opposition_schools": ["Adivinhação", "Evocação"]
+  },
+  {
+    "id": "diviner",
+    "specialist_pt": "Adivinho",
+    "specialist_en": "Diviner",
+    "school_pt": "Adivinhação",
+    "school_en": "Divination",
+    "allowed_races": ["Human", "Half-Elf", "Elf"],
+    "min_requirements": { "wisdom": 16 },
+    "opposition_schools": ["Conjuração"]
+  },
+  {
+    "id": "enchanter",
+    "specialist_pt": "Feiticeiro",
+    "specialist_en": "Enchanter",
+    "school_pt": "Encantamento",
+    "school_en": "Enchantment/Charm",
+    "allowed_races": ["Human", "Half-Elf", "Elf"],
+    "min_requirements": { "charisma": 16 },
+    "opposition_schools": ["Evocação", "Necromancia"]
+  },
+  {
+    "id": "illusionist",
+    "specialist_pt": "Ilusionista",
+    "specialist_en": "Illusionist",
+    "school_pt": "Ilusão",
+    "school_en": "Illusion/Phantasm",
+    "allowed_races": ["Human", "Gnome"],
+    "min_requirements": { "dexterity": 16 },
+    "opposition_schools": ["Necromancia", "Evocação", "Abjuração"]
+  },
+  {
+    "id": "invoker",
+    "specialist_pt": "Invocador",
+    "specialist_en": "Invoker",
+    "school_pt": "Evocação",
+    "school_en": "Invocation/Evocation",
+    "allowed_races": ["Human"],
+    "min_requirements": { "constitution": 16 },
+    "opposition_schools": ["Conjuração"]
+  },
+  {
+    "id": "necromancer",
+    "specialist_pt": "Necromante",
+    "specialist_en": "Necromancer",
+    "school_pt": "Necromancia",
+    "school_en": "Necromancy",
+    "allowed_races": ["Human"],
+    "min_requirements": { "wisdom": 16 },
+    "opposition_schools": ["Ilusão", "Encantamento"]
+  },
+  {
+    "id": "transmuter",
+    "specialist_pt": "Transmutador",
+    "specialist_en": "Transmuter",
+    "school_pt": "Alteração",
+    "school_en": "Alteration",
+    "allowed_races": ["Human", "Half-Elf"],
+    "min_requirements": { "dexterity": 15 },
+    "opposition_schools": ["Abjuração", "Necromancia"]
+  }
+]

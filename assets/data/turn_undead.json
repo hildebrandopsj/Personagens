@@ -1,0 +1,37 @@
+{
+  "level_columns": [
+    { "label": "1", "min_level": 1, "max_level": 1 },
+    { "label": "2", "min_level": 2, "max_level": 2 },
+    { "label": "3", "min_level": 3, "max_level": 3 },
+    { "label": "4", "min_level": 4, "max_level": 4 },
+    { "label": "5", "min_level": 5, "max_level": 5 },
+    { "label": "6", "min_level": 6, "max_level": 6 },
+    { "label": "7", "min_level": 7, "max_level": 7 },
+    { "label": "8", "min_level": 8, "max_level": 8 },
+    { "label": "9-13", "min_level": 9, "max_level": 13 },
+    { "label": "14+", "min_level": 14, "max_level": null }
+  ],
+  "paladin_level_offset": -2,
+  "paladin_min_level": 3,
+  "legend": {
+    "T": { "pt": "Expulsar automático", "en": "Automatic turn" },
+    "D": { "pt": "Destruir automático", "en": "Automatic destroy" },
+    "D*": { "pt": "Destruir (efeito ampliado)", "en": "Automatic destroy (enhanced)" },
+    "-": { "pt": "Impossível", "en": "Impossible" }
+  },
+  "rows": [
+    { "id": "skeleton", "name_pt": "Esqueleto ou 1 DV", "name_en": "Skeleton (1 HD)", "results": ["10", "7", "4", "T", "T", "D", "D", "D*", "D*", "D*"] },
+    { "id": "zombie", "name_pt": "Zumbi", "name_en": "Zombie", "results": ["13", "10", "7", "4", "T", "T", "D", "D", "D*", "D*"] },
+    { "id": "ghoul", "name_pt": "Carniçal ou 2 DV", "name_en": "Ghoul (2 HD)", "results": ["16", "13", "10", "7", "4", "T", "T", "D", "D", "D*"] },
+    { "id": "shadow", "name_pt": "Sombra ou 3-4 DV", "name_en": "Shadow (3–4 HD)", "results": ["19", "16", "13", "10", "7", "4", "T", "T", "D", "D"] },
+    { "id": "wight", "name_pt": "Vulto ou 5 DV", "name_en": "Wight (4+ HD)", "results": ["20", "19", "16", "13", "10", "7", "4", "T", "T", "D"] },
+    { "id": "ghast", "name_pt": "Carneçal", "name_en": "Ghast", "results": ["-", "20", "19", "16", "13", "10", "7", "4", "T", "T"] },
+    { "id": "wraith", "name_pt": "Aparição ou 6 DV", "name_en": "Wraith", "results": ["-", "-", "20", "19", "16", "13", "10", "7", "4", "T"] },
+    { "id": "mummy", "name_pt": "Múmia ou 7 DV", "name_en": "Mummy", "results": ["-", "-", "-", "20", "19", "16", "13", "10", "7", "4"] },
+    { "id": "spectre", "name_pt": "Espectro ou 8 DV", "name_en": "Spectre", "results": ["-", "-", "-", "-", "20", "19", "16", "13", "10", "7"] },
+    { "id": "vampire", "name_pt": "Vampiro ou 9 DV", "name_en": "Vampire", "results": ["-", "-", "-", "-", "-", "20", "19", "16", "13", "10"] },
+    { "id": "ghost", "name_pt": "Fantasma ou 10 DV", "name_en": "Ghost", "results": ["-", "-", "-", "-", "-", "-", "20", "19", "16", "13"] },
+    { "id": "lich", "name_pt": "Lich ou 11+ DV", "name_en": "Lich", "results": ["-", "-", "-", "-", "-", "-", "-", "20", "19", "16"] },
+    { "id": "special", "name_pt": "Especial**", "name_en": "Special", "results": ["-", "-", "-", "-", "-", "-", "-", "-", "20", "19"] }
+  ]
+}
