@@ -120,5 +120,3 @@ flutter build windows --release
 # Android APK Release
 flutter build apk --release
 ```
-
-> **Nota sobre `google_fonts`:** as fontes `Cinzel` e `Inter` (`Regular`, `SemiBold` e `Bold`) estão empacotadas em `assets/google_fonts/` com `GoogleFonts.config.allowRuntimeFetching = false` em `lib/main.dart`, garantindo uso 100% offline.
