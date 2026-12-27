@@ -9,8 +9,7 @@ enum ProficiencyGroupTab {
   warrior('Warrior', 'Homem de Armas', 'Warrior'),
   priest('Priest', 'Sacerdote', 'Priest'),
   wizard('Wizard', 'Arcano', 'Wizard'),
-  rogue('Rogue', 'Ladino', 'Rogue'),
-  psionicist('Psionicist', 'Psionista', 'Psionicist');
+  rogue('Rogue', 'Ladino', 'Rogue');
 
   final String key;
   final String labelPt;
@@ -48,9 +47,6 @@ enum ProficiencyGroupTab {
           (k.contains('ladino') || k.contains('ladr'))) {
         return entry.value;
       }
-      if (this == ProficiencyGroupTab.psionicist && k.contains('psion')) {
-        return entry.value;
-      }
     }
     return const [];
   }
@@ -83,8 +79,6 @@ abstract final class ProficiencyGroupRules {
             k.contains('ladino') ||
             k.contains('ladr')) {
           allowed.add(ProficiencyGroupTab.rogue);
-        } else if (k.contains('psion')) {
-          allowed.add(ProficiencyGroupTab.psionicist);
         }
       }
       if (allowed.isNotEmpty) return allowed;
@@ -133,9 +127,6 @@ abstract final class ProficiencyGroupRules {
           ProficiencyGroupTab.warrior,
           ProficiencyGroupTab.wizard,
         ]);
-      case 'psionicist':
-      case 'psionista':
-        allowed.add(ProficiencyGroupTab.psionicist);
     }
     return allowed;
   }
@@ -214,8 +205,10 @@ class _AddProficiencyTabbedDialogState
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
-    final isEn =
-        Localizations.localeOf(context).languageCode.toLowerCase().startsWith('en');
+    final isEn = Localizations.localeOf(context)
+        .languageCode
+        .toLowerCase()
+        .startsWith('en');
     final allowedGroups = ProficiencyGroupRules.allowedGroupsForClass(
       catalog: widget.catalog,
       classId: widget.classId,
