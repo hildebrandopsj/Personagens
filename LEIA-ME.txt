@@ -1,0 +1,125 @@
+================================================================================
+                        AD&D 2e Character Manager
+                            Guia Rápido — LEIA-ME
+                                 Versão 1.0.0
+================================================================================
+
+Obrigado por usar o AD&D 2e Character Manager!
+Este aplicativo é um gerenciador de fichas de personagens para Advanced
+Dungeons & Dragons (2ª Edição), funcionando 100% offline, em Português (PT-BR)
+e Inglês (EN).
+
+--------------------------------------------------------------------------------
+1. COMO EXECUTAR
+--------------------------------------------------------------------------------
+
+WINDOWS:
+  1. Extraia TODO o conteúdo do pacote compactado (.zip) para uma pasta.
+  2. IMPORTANTE: NÃO mova apenas o executável (.exe) para fora da pasta.
+     Mantenha-o junto com as bibliotecas (.dll) e a pasta "data".
+  3. Execute o arquivo "adnd_manager.exe".
+
+  Observação sobre o Windows SmartScreen:
+  Como o aplicativo não possui certificado digital comercial, o Windows pode
+  exibir um aviso azul ("O Windows protegeu o computador"). Se isso ocorrer,
+  clique em "Mais informações" e depois em "Executar assim mesmo".
+
+ANDROID (se aplicável):
+  1. Transfira o arquivo .apk para o dispositivo.
+  2. Abra o arquivo para instalar (pode ser necessário permitir a instalação
+     de fontes desconhecidas nas configurações do aparelho).
+
+--------------------------------------------------------------------------------
+2. REQUISITOS
+--------------------------------------------------------------------------------
+
+  - Windows 10 ou 11 (64 bits) — para a versão desktop.
+  - Não requer conexão com a internet (regras e fontes Cinzel/Inter já estão
+    embutidas no aplicativo).
+
+--------------------------------------------------------------------------------
+3. PRINCIPAIS RECURSOS
+--------------------------------------------------------------------------------
+
+  * Gerenciamento de Personagens (Roster)
+    - Crie, abra, edite, salve, exporte e exclua várias fichas de personagem.
+
+  * Atributos e Rolagem Clássica
+    - 5 métodos clássicos de rolagem de atributos do AD&D 2e.
+    - Suporte a Força Extraordinária (18/01 a 18/00) para guerreiros
+      (exceto Halflings).
+    - Modificadores raciais aplicados automaticamente sem alterar os valores
+      base rolados.
+
+  * Classes, Multiclasse, XP e PV
+    - 9 classes base + suporte a multiclasse (inclusive triplas).
+    - Cálculo automático de nível por XP, TAC0, BBA e melhores salvaguardas.
+    - Prêmios individuais de XP por classe (PT/EN).
+    - Rolagem de PV iniciais e histórico de PV por nível (com uma linha para
+      cada classe que subir de nível em personagens multiclasse).
+    - Exibição das habilidades específicas da raça.
+
+  * Perícias e Combate
+    - Perícias com armas e gerais (indicando +1 ponto quando fora da classe).
+    - Idiomas bônus (Inteligência) somados aos pontos de perícias gerais.
+    - Especialização em armas exclusiva para Guerreiro (Fighter) puro
+      (+1 ataque, +2 dano, custo de 2 pontos) e ataques extras da Tabela 35.
+    - Botões para rolar ataque (d20 com CA acertada, crítico/erro crítico) e
+      dano para criaturas Pequenas/Médias (P-M) e Grandes (G).
+    - Poder da Fé (Clérigos e Paladinos) e Talentos de Ladrão/Bardo.
+
+  * Magia Arcana e Divina
+    - Controle de espaços por círculo, bônus de Sabedoria para sacerdotes e
+      +1 espaço para Magos Especialistas.
+    - Suporte a multiclasse com ambas as tradições (Arcana e Divina) e
+      cadastro manual de magias.
+    - Botão "Descansar" para restaurar espaços e magias.
+
+  * Inventário, Moedas e Movimentação
+    - Abas separadas para Armas, Armaduras, Escudos e Equipamentos.
+    - Controle de moedas (PO, PP, PC, PE, PL), ouro inicial e rações/água.
+    - Cálculo automático de carga, CA efetiva e taxa de movimentação.
+
+  * Exportação em PDF A4
+    - Gere e imprima a ficha completa em formato A4 (PT-BR ou EN), com
+      alinhamento localizado, habilidades raciais e XP detalhado por classe
+      em personagens multiclasse.
+
+  * Idioma e Rolador de Dados
+    - Alterne entre Português e Inglês diretamente no aplicativo.
+    - Rolador de dados livre com histórico recente de rolagens.
+
+--------------------------------------------------------------------------------
+4. ONDE OS DADOS SÃO SALVOS E BACKUP
+--------------------------------------------------------------------------------
+
+  - As fichas são salvas automaticamente no armazenamento local do dispositivo
+    (SharedPreferences).
+  - Recomendamos usar periodicamente a opção de exportação no gerenciamento de
+    personagens (ou gerar o PDF A4) para manter uma cópia de segurança das
+    suas fichas, especialmente antes de formatar o computador ou atualizar
+    o aplicativo.
+
+--------------------------------------------------------------------------------
+5. SOLUÇÃO DE PROBLEMAS
+--------------------------------------------------------------------------------
+
+  - O aplicativo não abre:
+    Confirme que todos os arquivos do .zip foram extraídos para a mesma pasta
+    e que o arquivo "adnd_manager.exe" não está sendo executado de dentro do
+    arquivo compactado.
+
+  - Acentos estranhos no PDF:
+    O aplicativo utiliza fontes padrão de PDF (Helvetica) para impressão leve.
+    Caso encontre algum caractere especial ausente, ele é normalizado
+    automaticamente pelo gerador de PDF.
+
+--------------------------------------------------------------------------------
+6. AVISO LEGAL
+--------------------------------------------------------------------------------
+
+  Este é um utilitário independente criado para auxiliar jogadores e mestres.
+  Advanced Dungeons & Dragons (AD&D) e demais marcas e regras citadas
+  pertencem aos seus respectivos detentores de direitos.
+
+================================================================================

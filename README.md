@@ -18,6 +18,7 @@ Gerenciador completo de fichas de personagens para **Advanced Dungeons & Dragons
   - Alias automático para `Illusionist` / `Ilusionista` mapeado para `Specialist`.
   - Cálculo automático de nível por XP, TAC0, BBA, Salvaguardas (melhor valor entre classes), Dados de Vida e lembretes de subida de nível.
   - Tabela de prêmios individuais de XP por classe (PT/EN).
+  - Histórico de PV por nível com uma linha por classe em personagens multiclasse.
   - Habilidades específicas de raça carregadas via JSON (`racial_abilities.json`).
 - **Combate, Perícias e Talentos**
   - Perícias com armas e perícias gerais (catálogo em abas por grupo, indicando `+1 pt` para perícias fora do grupo da classe).
@@ -35,7 +36,7 @@ Gerenciador completo de fichas de personagens para **Advanced Dungeons & Dragons
   - Cálculo de peso carregado, status de carga, CA efetiva (corpo a corpo / distância / surpreendido / flanqueado) e taxa de movimentação modificada (**Tabelas 48 e 64**).
   - Controle de moedas (`PO`, `PP`, `PC`, `PE`, `PL`), rolagem de ouro inicial (**Tabela 43**) e rações/água.
 - **Exportação em PDF A4**
-  - Geração e pré-visualização de ficha completa em formato **A4** em Português ou Inglês via `pdf` e `printing`, incluindo habilidades raciais.
+  - Geração e pré-visualização de ficha completa em formato **A4** em Português ou Inglês via `pdf` e `printing`, incluindo habilidades raciais, alinhamento localizado e XP detalhado por classe em personagens multiclasse.
 
 ---
 
@@ -49,7 +50,7 @@ Gerenciador completo de fichas de personagens para **Advanced Dungeons & Dragons
 | **pdf** & **printing** | `^3.12.0` / `^5.15.1` — geração e pré-visualização de ficha A4 |
 | **shared_preferences** | `^2.5.6` — persistência local de personagens |
 | **intl** & **flutter_localizations** | `0.20.2` — internacionalização PT-BR / EN |
-| **google_fonts** | `^6.2.1` — tipografia do tema escuro |
+| **google_fonts** | `^6.2.1` — tipografia do tema escuro (`Cinzel` e `Inter` empacotadas offline) |
 | **flutter_launcher_icons** | `^0.14.3` — ícone Android (`assets/icon/app_icon.png`) |
 
 ---
@@ -59,6 +60,7 @@ Gerenciador completo de fichas de personagens para **Advanced Dungeons & Dragons
 ```text
 assets/
   data/          # 21 tabelas de regras AD&D 2e em JSON
+  google_fonts/  # Fontes Cinzel e Inter (Regular, SemiBold e Bold) para uso offline
   icon/          # Ícone do aplicativo (Android)
 docs/
   arquitetura.md
@@ -119,4 +121,4 @@ flutter build windows --release
 flutter build apk --release
 ```
 
-> **Nota sobre `google_fonts`:** sem fontes `.ttf` empacotadas em `assets/`, o `google_fonts` faz download via HTTP na primeira execução. Para uso 100% offline, empacote as fontes utilizadas no `pubspec.yaml`.
+> **Nota sobre `google_fonts`:** as fontes `Cinzel` e `Inter` (`Regular`, `SemiBold` e `Bold`) estão empacotadas em `assets/google_fonts/` com `GoogleFonts.config.allowRuntimeFetching = false` em `lib/main.dart`, garantindo uso 100% offline.
